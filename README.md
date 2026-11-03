@@ -29,5 +29,3 @@ const daria = {
 **Amazon** (2019): joined as a marketing intern and couldn't stop writing code: Lambdas, plus Selenium bots that took over the team's weekly click-throughs
 
 </details>
-
-📫 [LinkedIn](https://www.linkedin.com/in/daria-carlotta-maino/)
